@@ -1,14 +1,14 @@
 {
   "validate.ms": {
-    "value": 0.58,
+    "value": 0.89,
     "unit": "ms"
   },
   "layout.ms": {
-    "value": 70.81,
+    "value": 84.04,
     "unit": "ms"
   },
   "render.ms": {
-    "value": 0.46,
+    "value": 0.92,
     "unit": "ms"
   },
   "overview.bytes": {
@@ -16,7 +16,7 @@
     "unit": "bytes"
   },
   "document.ms": {
-    "value": 554.2,
+    "value": 793.13,
     "unit": "ms"
   },
   "document.bytes": {
@@ -32,7 +32,7 @@
     "unit": "count"
   },
   "tour.ms": {
-    "value": 132.98,
+    "value": 181.44,
     "unit": "ms"
   },
   "tour.bytes": {
@@ -44,7 +44,7 @@
     "unit": "bytes"
   },
   "freeze.ms": {
-    "value": 1.74,
+    "value": 4.2,
     "unit": "ms"
   },
   "runtime.bytes": {
